@@ -1,7 +1,7 @@
 <template>
     <div id="app">
         <div class="map-china">
-            <Map :map-id="'map-china'"
+            <EchartsMap :map-id="'map-china'"
                  :area-click="areaClick1"
                  :map-style="'height: 500px; width: 700px;'"
                  :area="'中国'"
@@ -9,7 +9,7 @@
                  :scatter-data="scatterData1"/>
         </div>
         <div v-if="province.showProvince" class="map-province">
-            <Map :map-id="'map-province'"
+            <EchartsMap :map-id="'map-province'"
                  :area-click="areaClick2"
                  :map-style="'height: 500px; width: 700px;'"
                  :area="province.name"
@@ -20,12 +20,12 @@
 </template>
 
 <script>
-    import Map from './components/Map.vue'
+    import EchartsMap from './components/Map.vue'
 
     export default {
         name: 'App',
         components: {
-            Map
+            EchartsMap
         },
         data() {
             return {

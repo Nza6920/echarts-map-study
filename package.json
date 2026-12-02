@@ -10,16 +10,16 @@
   "dependencies": {
     "core-js": "^3.6.4",
     "echarts": "^4.7.0",
-    "vue": "^2.6.11"
+    "vue": "2.7.16"
   },
   "devDependencies": {
-    "@vue/cli-plugin-babel": "~4.3.0",
-    "@vue/cli-plugin-eslint": "~4.3.0",
-    "@vue/cli-service": "~4.3.0",
-    "babel-eslint": "^10.1.0",
-    "eslint": "^6.7.2",
-    "eslint-plugin-vue": "^6.2.2",
-    "vue-template-compiler": "^2.6.11"
+    "@babel/eslint-parser": "^7.28.0",
+    "@vue/cli-plugin-babel": "~5.0.9",
+    "@vue/cli-plugin-eslint": "~5.0.9",
+    "@vue/cli-service": "~5.0.9",
+    "eslint": "^8.57.1",
+    "eslint-plugin-vue": "^9.33.0",
+    "vue-template-compiler": "2.7.16"
   },
   "eslintConfig": {
     "root": true,
@@ -31,13 +31,30 @@
       "eslint:recommended"
     ],
     "parserOptions": {
-      "parser": "babel-eslint"
+      "parser": "@babel/eslint-parser"
     },
-    "rules": {}
+    "rules": {},
+    "overrides": [
+      {
+        "files": [
+          "src/assets/map/js/**/*.js"
+        ],
+        "env": {
+          "amd": true
+        }
+      }
+    ]
   },
   "browserslist": [
     "> 1%",
     "last 2 versions",
     "not dead"
-  ]
+  ],
+  "overrides": {
+    "cross-spawn@<6.0.7": "^6.0.10",
+    "websocket-driver": "^0.8.1",
+    "yorkie": {
+      "cross-spawn": "^6.0.10"
+    }
+  }
 }
