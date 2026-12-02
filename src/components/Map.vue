@@ -6,7 +6,7 @@
 
 <script>
     export default {
-        name: 'Map',
+        name: 'EchartsMap',
         props: {
             mapId: {
               type: String,
