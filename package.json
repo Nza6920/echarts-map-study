@@ -61,7 +61,10 @@
     "@vue/component-compiler-utils": {
       "postcss": "^8.5.34"
     },
-    "serialize-javascript": "^7.1.4"
+    "serialize-javascript": "^7.1.4",
+    "css-select@4.3.0": {
+      "css-what": "8.1.0"
+    }
   },
   "engines": {
     "node": ">=22.15.0"
